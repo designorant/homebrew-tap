@@ -23,12 +23,10 @@ class Ccblocks < Formula
     <<~EOS
       To get started:
         ccblocks setup
-    EOS
-  end
 
-  def uninstall
-    # Clean up LaunchAgent/systemd schedulers before Homebrew removes files
-    system bin/"ccblocks", "uninstall", "--force"
+      Homebrew does not remove the scheduled jobs. Before `brew uninstall ccblocks`, run:
+        ccblocks uninstall
+    EOS
   end
 
   test do
