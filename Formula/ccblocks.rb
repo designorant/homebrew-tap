@@ -1,8 +1,8 @@
 class Ccblocks < Formula
   desc "Time-shift Claude sessions to match your working hours"
   homepage "https://github.com/designorant/ccblocks"
-  url "https://github.com/designorant/ccblocks/archive/refs/tags/v1.1.5.tar.gz"
-  sha256 "759747b6dd830d844dc68e81f4d9039eb5eb2f80684e4881a86b2275fe336225"
+  url "https://github.com/designorant/ccblocks/archive/refs/tags/v1.1.6.tar.gz"
+  sha256 "121b312ee09e1daafb1f8cc491aa816219b78ec4e9426f0e34f8a7efbf9aa834"
   license "MIT"
 
   depends_on "bash"
